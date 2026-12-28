@@ -10,6 +10,7 @@ overrides:
   source-map-js@<1.2.2: ^1.2.2
   sharp@<0.35.5: ^0.35.5
   cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  vite@>=8.3.0 <8.3.7: ^8.3.7
 # braces (GHSA-vfj7-8cjw-p6xm) has no patched release. Reached only through devDependencies (eslint-config-next, knip, shadcn), none of which the standalone build ships.
 auditConfig:
   ignoreGhsas:
